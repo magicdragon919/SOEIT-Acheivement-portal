@@ -59,7 +59,14 @@ const LoginPage = () => {
         try {
             const data = await login({ email: form.email, password: form.password });
             toast.success(data.message || 'Welcome back!');
-            const redirect = from || (data.user.role === 'student' ? '/dashboard' : '/admin/dashboard');
+
+            let redirect = from;
+            if (!redirect) {
+                if (data.user.role === 'admin') redirect = '/admin/dashboard';
+                else if (data.user.role === 'faculty') redirect = '/faculty/dashboard';
+                else redirect = '/dashboard';
+            }
+
             navigate(redirect, { replace: true });
         } catch (err) {
             toast.error(err.response?.data?.message || 'Login failed');
@@ -87,7 +94,7 @@ const LoginPage = () => {
                         <div className="form-group" style={{ marginBottom: 0 }}>
                             <div style={{ position: 'relative' }}>
                                 <input
-                                    type="email"
+                                    type="text"
                                     className={`form-control ${errors.email ? 'error' : ''}`}
                                     style={{ padding: '1rem 1.25rem', height: 'auto', background: '#f8fafc', border: 'none' }}
                                     placeholder="Username"
@@ -161,7 +168,7 @@ const LoginPage = () => {
                 </div>
 
                 <div className="alert alert-info" style={{ marginTop: '1.5rem', fontSize: '0.8rem', background: '#f1f5f9', border: 'none', color: '#475569' }}>
-                    <strong>Demo Accounts:</strong> AJU/221403 / Test@123 | AJU/ADMIN / Admin@123
+                    <strong>Demo Accounts:</strong> AJU/221403 (Student) | AJU/FACULTY (Faculty) | AJU/ADMIN (Admin) | <br /> <strong>Pass:</strong> Test@123 / Faculty@123 / Admin@123
                 </div>
             </div>
         </div>

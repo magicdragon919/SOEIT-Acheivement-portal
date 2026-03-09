@@ -78,27 +78,6 @@ const Footer = () => {
                             ))}
                         </nav>
                     </div>
-
-                    {/* Contact Details */}
-                    <div>
-                        <h4 className="footer-heading">Reach Us</h4>
-                        <div className="flex flex-col gap-4">
-                            <div className="flex items-start gap-3">
-                                <Mail size={18} className="text-brand-500 mt-1 shrink-0" />
-                                <div>
-                                    <div className="text-xs font-bold text-gray-400 uppercase mb-1">Email Us</div>
-                                    <a href="mailto:soeit@arkajainuniversity.ac.in" className="text-sm text-gray-600 hover:text-brand-600 transition">soeit@arkajainuniversity.ac.in</a>
-                                </div>
-                            </div>
-                            <div className="flex items-start gap-3">
-                                <MapPin size={18} className="text-brand-500 mt-1 shrink-0" />
-                                <div>
-                                    <div className="text-xs font-bold text-gray-400 uppercase mb-1">Location</div>
-                                    <span className="text-sm text-gray-600">Jamshedpur, Jharkhand, India</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
                 </div>
 
                 <div className="footer-bottom">

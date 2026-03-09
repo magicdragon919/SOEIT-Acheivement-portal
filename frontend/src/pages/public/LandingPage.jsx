@@ -142,7 +142,7 @@ const testimonials = [
     },
     {
         quote: "As a student, seeing my dashboard grow with verified badges motivates me to participate in more hackathons and technical certifications.",
-        author: "Ritesh Kumar",
+        author: "Magic Dragon",
         role: "Final Year Student , CCS Club President",
         initial: "R"
     },
@@ -258,7 +258,7 @@ const LandingPage = () => {
                                 <div className="flex items-center gap-3">
                                     <div className="w-12 h-12 rounded-full bg-brand-50 flex items-center justify-center text-brand-600 font-bold border border-brand-100">RK</div>
                                     <div>
-                                        <div className="font-bold text-gray-900">Ritesh Kumar</div>
+                                        <div className="font-bold text-gray-900">Magic Dragon</div>
                                         <div className="text-xs text-gray-500">B.Tech | 4th Year</div>
                                     </div>
                                 </div>

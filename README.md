@@ -249,8 +249,3 @@ cd frontend && npm run dev
 - [ ] **Alumni Integration** — Extending achievement lifecycles to SOEIT post-graduates.
 - [ ] **Institutional Dashboard** — High-level dean's view for department-wide comparisons.
 - [ ] **Mobile App** — React Native companion for on-the-go achievement submission.
-
----
-
-**Designed & Engineered for the School of Engineering & IT**
-*Arka Jain University — Pioneering Technical Education & Student Success*
